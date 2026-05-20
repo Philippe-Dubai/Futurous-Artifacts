@@ -1,0 +1,51 @@
+{
+  "name": "@futurous/artifacts",
+  "version": "1.0.0",
+  "description": "Strategic templates library for prospective analysis, complexity mapping, and holistic disruption assessment",
+  "main": "HUB/FUTUROUS_ARTIFACTS_HUB.jsx",
+  "author": {
+    "name": "Philippe Blanchard",
+    "email": "philippe@futurous-academy.org",
+    "url": "https://futurous-academy.org"
+  },
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:Philippe-Blanchard/Futurous-Artifacts.git"
+  },
+  "keywords": [
+    "strategic-analysis",
+    "prospective",
+    "complexity-mapping",
+    "stakeholder-management",
+    "disruption-analysis",
+    "futurous",
+    "templates",
+    "react"
+  ],
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs": "echo 'Documentation available in /docs folder'"
+  },
+  "devDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
+    "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "files": [
+    "HUB/",
+    "templates/",
+    "docs/",
+    "DESIGN_STANDARDS.md",
+    "VERSIONING.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
